@@ -10,7 +10,7 @@
 
 | Биржа и лента новостей | График котировок | Инвестиционный портфель | Итоги и концовки |
 | :---: | :---: | :---: | :---: |
-| ![Market](screenshots/StockMarketSim_1.png) | ![Chart](screenshots/StockMarketSim_2.png) | ![Portfolio](screenshots/StockMarketSim_3.png) | ![Ending](screenshots/StockMarketSim_BadEnd.png) |
+| ![Market](StockMarketScreenshots/StockMarketSim_1.png) | ![Chart](StockMarketScreenshots/StockMarketSim_2.png) | ![Portfolio](StockMarketScreenshots/StockMarketSim_3.png) | ![Ending](StockMarketScreenshots/StockMarketSim_BadEnd.png) |
 
 ---
 

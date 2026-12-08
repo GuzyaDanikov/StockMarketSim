@@ -1,0 +1,800 @@
+[gd_scene format=3 uid="uid://f1uoju83of14"]
+
+[ext_resource type="Script" uid="uid://bap0kcwhdhld5" path="res://control.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://pst482gfdeea" path="res://OrderWindow.gd" id="2_0xm2m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0xm2m"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yaehf"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+bg_color = Color(0.15294118, 0.15294118, 0.15294118, 1)
+corner_radius_top_left = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0xm2m"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+bg_color = Color(0.15294118, 0.15294118, 0.15294118, 1)
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_074og"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+bg_color = Color(0.15294118, 0.15294118, 0.15294118, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cegan"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+bg_color = Color(0.15294118, 0.15294118, 0.15294118, 1)
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vivmo"]
+content_margin_left = 20.0
+bg_color = Color(0.12225228, 0.12225222, 0.12225223, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_efxa6"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+bg_color = Color(0.9471994, 0.9471994, 0.9471994, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.45840496, 0.45840508, 0.45840478, 1)
+border_blend = true
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ycdy4"]
+bg_color = Color(0.15294118, 0.15294118, 0.15294118, 1)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h2yge"]
+bg_color = Color(0.23392546, 0.23392546, 0.23392543, 1)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1bvp3"]
+bg_color = Color(0.18000498, 0.18000484, 0.18000486, 1)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7mycd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lquwl"]
+content_margin_left = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7mycd"]
+bg_color = Color(1.7447397e-06, 0.48552126, 0.004771298, 1)
+corner_radius_top_left = 35
+corner_radius_top_right = 35
+corner_radius_bottom_right = 35
+corner_radius_bottom_left = 35
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_272bh"]
+bg_color = Color(0, 0.6156863, 0, 1)
+corner_radius_top_left = 35
+corner_radius_top_right = 35
+corner_radius_bottom_right = 35
+corner_radius_bottom_left = 35
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kek77"]
+bg_color = Color(0, 0.513002, 0, 1)
+corner_radius_top_left = 35
+corner_radius_top_right = 35
+corner_radius_bottom_right = 35
+corner_radius_bottom_left = 35
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lquwl"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+corner_radius_top_left = 35
+corner_radius_top_right = 35
+corner_radius_bottom_right = 35
+corner_radius_bottom_left = 35
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5vw27"]
+bg_color = Color(0.31431624, 0.31431606, 0.31431615, 1)
+corner_radius_top_left = 35
+corner_radius_top_right = 35
+corner_radius_bottom_right = 35
+corner_radius_bottom_left = 35
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4c57u"]
+bg_color = Color(0.2231029, 0.2231029, 0.22310287, 1)
+corner_radius_top_left = 35
+corner_radius_top_right = 35
+corner_radius_bottom_right = 35
+corner_radius_bottom_left = 35
+
+[sub_resource type="Theme" id="Theme_ig7tw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dg77c"]
+bg_color = Color(0, 0, 0, 0.93333334)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1bvp3"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h2yge"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+
+[node name="Control" type="Control" unique_id=1961747146]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ig7tw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2132340890]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.043039158, 0.04303915, 0.04303915, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2017549025]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 50
+
+[node name="Panel_Order" type="Panel" parent="MarginContainer" unique_id=417419439]
+visible = false
+layout_mode = 2
+script = ExtResource("2_0xm2m")
+
+[node name="OrderLayout" type="VBoxContainer" parent="MarginContainer/Panel_Order" unique_id=227881715]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 50
+
+[node name="HBoxContainer_Header" type="HBoxContainer" parent="MarginContainer/Panel_Order/OrderLayout" unique_id=2093135501]
+layout_mode = 2
+
+[node name="Button_BackToStockDetail" type="Button" parent="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Header" unique_id=1289125170]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "←"
+
+[node name="Label_PageTitle" type="Label" parent="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Header" unique_id=963255160]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxEmpty_0xm2m")
+vertical_alignment = 1
+
+[node name="HBoxContainer_Company" type="HBoxContainer" parent="MarginContainer/Panel_Order/OrderLayout" unique_id=929939109]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+theme_override_constants/separation = -1
+
+[node name="Label_CompanyName" type="Label" parent="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Company" unique_id=333651357]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxFlat_yaehf")
+vertical_alignment = 1
+
+[node name="Label_CurrentPrice" type="Label" parent="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Company" unique_id=636990410]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxFlat_0xm2m")
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="VBoxContainer_Balance" type="VBoxContainer" parent="MarginContainer/Panel_Order/OrderLayout" unique_id=1537137961]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+theme_override_constants/separation = -1
+
+[node name="Label_AccountInfo" type="Label" parent="MarginContainer/Panel_Order/OrderLayout/VBoxContainer_Balance" unique_id=935620673]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_074og")
+text = "Ваш счёт"
+vertical_alignment = 1
+
+[node name="Label_AvailableCash" type="Label" parent="MarginContainer/Panel_Order/OrderLayout/VBoxContainer_Balance" unique_id=67464611]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxFlat_cegan")
+vertical_alignment = 1
+
+[node name="Label_OrderType" type="Label" parent="MarginContainer/Panel_Order/OrderLayout" unique_id=234319185]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxEmpty_0xm2m")
+text = "Рыночная заявка"
+vertical_alignment = 1
+
+[node name="HBoxContainer_Quantity" type="HBoxContainer" parent="MarginContainer/Panel_Order/OrderLayout" unique_id=1946736815]
+layout_mode = 2
+
+[node name="LineEdit_QtyInput" type="LineEdit" parent="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Quantity" unique_id=997317316]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_uneditable_color = Color(0.7204667, 0.7204678, 0.72046703, 1)
+theme_override_colors/font_placeholder_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxFlat_vivmo")
+
+[node name="Button_Minus" type="Button" parent="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Quantity" unique_id=1578662908]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "-"
+
+[node name="Button_Plus" type="Button" parent="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Quantity" unique_id=379925162]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "+"
+
+[node name="Label_QtyTitle" type="Label" parent="MarginContainer/Panel_Order/OrderLayout" unique_id=1100234172]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_0xm2m")
+text = "Количество лотов"
+vertical_alignment = 1
+
+[node name="Button_ExecuteOrder" type="Button" parent="MarginContainer/Panel_Order" unique_id=482034782]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -8.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 42
+text = "Выполнить"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1527766782]
+layout_mode = 2
+
+[node name="BalanceLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=791693341]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 42
+autowrap_mode = 2
+
+[node name="MenuMarketButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1286121340]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 42
+text = "Go to the market"
+
+[node name="Portfolio" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1567703737]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 42
+text = "My portfolio"
+
+[node name="PauseButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1570986389]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 42
+text = "Pause"
+
+[node name="VBoxContainer_Market" type="VBoxContainer" parent="MarginContainer" unique_id=315724493]
+layout_mode = 2
+
+[node name="NewsLabel" type="Label" parent="MarginContainer/VBoxContainer_Market" unique_id=1590987775]
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.0142752165, 0.014275218, 0.014275218, 1)
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxFlat_efxa6")
+autowrap_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer_Market" unique_id=1115711459]
+custom_minimum_size = Vector2(500, 500)
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer_Market/ScrollContainer" unique_id=612927842]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="BananaPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1111355712]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="SpaceBPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1979429546]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="OilPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=253852378]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="AdriaticaPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=22437823]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="NashMetalPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1782451710]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "Nash Metal"
+
+[node name="NeftPromPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=2030049535]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "NeftProm"
+
+[node name="RusNeftPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1747952650]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "Rusneft"
+
+[node name="VosmerkaGroupPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1388053286]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "Vosmerka Group"
+
+[node name="HunterHeadPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1722955410]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "HunterHead"
+
+[node name="TalashnikovGroupPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1229881554]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "Talashnikov Group"
+
+[node name="OnArktikaPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1607542351]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "OnArktika"
+
+[node name="YondexPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=142632650]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "Yondex"
+
+[node name="GolgePrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1879060624]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "Golge"
+
+[node name="NeVKontaktePrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=211581367]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "NeVKontakte"
+
+[node name="BankBTBPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1501102452]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "Bank BTB"
+
+[node name="ProstoBankPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1695016611]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "ProstoBank"
+
+[node name="StroiDomPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=1723625113]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "StroiDom"
+
+[node name="VozdukhoflotPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=968342051]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+text = "Vozdukhoflot"
+
+[node name="SperBankPrice" type="Button" parent="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer" unique_id=623542536]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1bvp3")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer_Market" unique_id=1004238450]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+
+[node name="Portfolio" type="Button" parent="MarginContainer/VBoxContainer_Market/HBoxContainer" unique_id=1941227400]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 42
+text = "My portfolio"
+
+[node name="PauseButton" type="Button" parent="MarginContainer/VBoxContainer_Market/HBoxContainer" unique_id=1992886496]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 42
+text = "Pause"
+
+[node name="BackToMenuFromMarketButton" type="Button" parent="MarginContainer/VBoxContainer_Market/HBoxContainer" unique_id=239453432]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 42
+text = "Back to menu"
+
+[node name="VBoxContainer_StockDetail" type="VBoxContainer" parent="MarginContainer" unique_id=143392220]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="HBoxContainer_Header" type="HBoxContainer" parent="MarginContainer/VBoxContainer_StockDetail" unique_id=603813417]
+layout_mode = 2
+
+[node name="BackToMarketButton" type="Button" parent="MarginContainer/VBoxContainer_StockDetail/HBoxContainer_Header" unique_id=109958760]
+custom_minimum_size = Vector2(115, 115)
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxEmpty_7mycd")
+text = "←"
+
+[node name="StockDetailTitleLabel" type="Label" parent="MarginContainer/VBoxContainer_StockDetail/HBoxContainer_Header" unique_id=119766606]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lquwl")
+vertical_alignment = 1
+
+[node name="StockDetailPriceTitleLabel" type="Label" parent="MarginContainer/VBoxContainer_StockDetail" unique_id=384351326]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lquwl")
+vertical_alignment = 1
+
+[node name="StockChart" type="Label" parent="MarginContainer/VBoxContainer_StockDetail" unique_id=635310760]
+custom_minimum_size = Vector2(700, 900)
+custom_maximum_size = Vector2(1000, 900)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 36
+
+[node name="StockDetailLabel" type="Label" parent="MarginContainer/VBoxContainer_StockDetail" unique_id=896968816]
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer_StockDetail" unique_id=1679472788]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="BuyButton" type="Button" parent="MarginContainer/VBoxContainer_StockDetail/HBoxContainer" unique_id=2127852405]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 0
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_7mycd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_272bh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kek77")
+text = "Buy"
+
+[node name="SellButton" type="Button" parent="MarginContainer/VBoxContainer_StockDetail/HBoxContainer" unique_id=946391619]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 0
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_lquwl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5vw27")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4c57u")
+text = "Sell"
+
+[node name="PauseButton" type="Button" parent="MarginContainer/VBoxContainer_StockDetail" unique_id=1986844693]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Pause"
+
+[node name="Panel_Portfolio" type="VBoxContainer" parent="MarginContainer" unique_id=1691490488]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel_Portfolio" unique_id=1657721773]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/Panel_Portfolio/VBoxContainer" unique_id=2061748710]
+custom_minimum_size = Vector2(500, 500)
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="PortfolioLabel" type="Label" parent="MarginContainer/Panel_Portfolio/VBoxContainer/ScrollContainer" unique_id=1236257740]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+autowrap_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel_Portfolio" unique_id=399946277]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+
+[node name="MarketButton" type="Button" parent="MarginContainer/Panel_Portfolio/HBoxContainer" unique_id=170583861]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 42
+text = "Go to market"
+
+[node name="PauseButton" type="Button" parent="MarginContainer/Panel_Portfolio/HBoxContainer" unique_id=605757991]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 42
+text = "Pause"
+
+[node name="BackToMenuFromPortfolioButton" type="Button" parent="MarginContainer/Panel_Portfolio/HBoxContainer" unique_id=1477516789]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 42
+text = "Back to menu"
+
+[node name="Panel_Event" type="Panel" parent="MarginContainer" unique_id=1479415731]
+custom_minimum_size = Vector2(500, 500)
+layout_mode = 2
+theme = SubResource("Theme_ig7tw")
+theme_override_styles/panel = SubResource("StyleBoxFlat_dg77c")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel_Event" unique_id=2009421881]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -162.0
+offset_bottom = 162.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EventTextLabel" type="Label" parent="MarginContainer/Panel_Event/VBoxContainer" unique_id=972956610]
+custom_minimum_size = Vector2(500, 200)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1bvp3")
+autowrap_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel_Event/VBoxContainer" unique_id=1958544799]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="EventStayButton" type="Button" parent="MarginContainer/Panel_Event/VBoxContainer/HBoxContainer" unique_id=1553519053]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 36
+text = "Stay"
+
+[node name="EventLeaveButton" type="Button" parent="MarginContainer/Panel_Event/VBoxContainer/HBoxContainer" unique_id=1089737974]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 36
+text = "Leave"
+
+[node name="Panel_EndGame" type="Panel" parent="MarginContainer" unique_id=258645041]
+custom_minimum_size = Vector2(500, 500)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel_EndGame" unique_id=1571898575]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -208.0
+offset_bottom = 208.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EndGameTitleLabel" type="Label" parent="MarginContainer/Panel_EndGame/VBoxContainer" unique_id=546365797]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "авааавв"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="EndGameDetailsLabel" type="Label" parent="MarginContainer/Panel_EndGame/VBoxContainer" unique_id=167100249]
+custom_minimum_size = Vector2(500, 250)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_h2yge")
+text = "авпвапвапвапвапвапва"
+autowrap_mode = 2
+
+[node name="RestartGameButton" type="Button" parent="MarginContainer/Panel_EndGame/VBoxContainer" unique_id=1288776264]
+custom_minimum_size = Vector2(280, 140)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 36
+text = "Restart"
+
+[connection signal="pressed" from="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Header/Button_BackToStockDetail" to="MarginContainer/Panel_Order" method="_on_button_back_to_stock_detail_pressed"]
+[connection signal="text_changed" from="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Quantity/LineEdit_QtyInput" to="MarginContainer/Panel_Order" method="_on_line_edit_qty_input_text_changed"]
+[connection signal="pressed" from="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Quantity/Button_Minus" to="MarginContainer/Panel_Order" method="_on_button_minus_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel_Order/OrderLayout/HBoxContainer_Quantity/Button_Plus" to="MarginContainer/Panel_Order" method="_on_button_plus_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel_Order/Button_ExecuteOrder" to="MarginContainer/Panel_Order" method="_on_button_execute_order_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/MenuMarketButton" to="." method="_on_menu_market_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Portfolio" to="." method="_on_menu_portfolio_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/PauseButton" to="." method="_on_pause_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/BananaPrice" to="." method="_on_banana_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/SpaceBPrice" to="." method="_on_space_b_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/OilPrice" to="." method="_on_oil_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/AdriaticaPrice" to="." method="_on_adriatica_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/NashMetalPrice" to="." method="_on_nash_metal_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/NeftPromPrice" to="." method="_on_neft_prom_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/RusNeftPrice" to="." method="_on_rus_neft_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/VosmerkaGroupPrice" to="." method="_on_vosmerka_group_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/HunterHeadPrice" to="." method="_on_hunter_head_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/TalashnikovGroupPrice" to="." method="_on_talashnikov_group_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/OnArktikaPrice" to="." method="_on_on_arktika_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/YondexPrice" to="." method="_on_yondex_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/GolgePrice" to="." method="_on_golge_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/NeVKontaktePrice" to="." method="_on_ne_v_kontakte_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/BankBTBPrice" to="." method="_on_bank_btb_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/ProstoBankPrice" to="." method="_on_prosto_bank_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/StroiDomPrice" to="." method="_on_stroi_dom_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/VozdukhoflotPrice" to="." method="_on_vozdukhoflot_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/ScrollContainer/VBoxContainer/SperBankPrice" to="." method="_on_sper_bank_price_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/HBoxContainer/Portfolio" to="." method="_on_menu_portfolio_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/HBoxContainer/PauseButton" to="." method="_on_pause_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_Market/HBoxContainer/BackToMenuFromMarketButton" to="." method="_on_back_to_menu_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_StockDetail/HBoxContainer_Header/BackToMarketButton" to="." method="_on_back_to_market_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_StockDetail/HBoxContainer/BuyButton" to="." method="_on_buy_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_StockDetail/HBoxContainer/SellButton" to="." method="_on_sell_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer_StockDetail/PauseButton" to="." method="_on_pause_button_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel_Portfolio/HBoxContainer/MarketButton" to="." method="_on_menu_market_button_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel_Portfolio/HBoxContainer/PauseButton" to="." method="_on_pause_button_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel_Portfolio/HBoxContainer/BackToMenuFromPortfolioButton" to="." method="_on_back_to_menu_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel_Event/VBoxContainer/HBoxContainer/EventStayButton" to="." method="_on_event_stay_button_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel_Event/VBoxContainer/HBoxContainer/EventLeaveButton" to="." method="_on_event_leave_button_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel_EndGame/VBoxContainer/RestartGameButton" to="." method="_on_restart_game_button_pressed"]
